@@ -1,6 +1,6 @@
 cask "ice" do
-  version "0.12.2"
-  sha256 "df120a09e4beb83ca1e414c2c547ff390d2b95244a331d1f255416275ac4edca"
+  version "0.12.3"
+  sha256 "a32b3d1e527bf4c5754473eab39e30a3d93592c0102d0f39a1301f51dc028152"
 
   url "https://github.com/Zak-Roz/Ice/releases/download/v#{version}/Ice.zip"
   name "Ice"
@@ -38,5 +38,8 @@ cask "ice" do
     Ice needs Accessibility and Screen Recording. If you used another
     build of Ice before, remove its entries there first, then grant
     them again; later updates keep them.
+
+    On macOS 27, Ice also needs Full Disk Access to hide apps with
+    macOS's own "Allow in the Menu Bar" switches.
   CAVEATS
 end
